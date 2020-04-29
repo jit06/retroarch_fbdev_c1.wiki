@@ -1,4 +1,4 @@
-Gamodroid (retroarch_fbdev:c1)) is an Odroid C1/C0 optimized retroarch build distribution.
+Gamodroid (retroarch_fbdev_c1) is an Odroid C1/C0 optimized retroarch build distribution.
 It is based on RetroPie and hardkernel's Ubuntu minimal image and use exclusively fbdev (no Xorg).
 
 It allows to quickly play confortably a lots of retro consoles including some N64 and Dreamcast games in full speed (eg. MarioKart, Mario64, CrazyTaxy, Sonic adventure...). 
