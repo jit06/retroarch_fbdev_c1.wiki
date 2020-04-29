@@ -19,6 +19,6 @@ In retroarch, go to online updater and update the following:
 * overlay
 * glsl shaders
 
-You can then go to first steps
+You can then go to [Roms and scraper](Roms-and-scraper)
 
-Note that it takes several hours to compile and setup everything. Basicaly, it's a customized Retropie install without emulationstation, so most if not all rRetropie docs are valid.
+Note that it takes several hours to compile and setup everything. Basicaly, it's a customized Retropie install without emulationstation, so most if not all Retropie docs are valid.
