@@ -3,10 +3,10 @@
 **Beware : building depends on retropie's uptrean and may not work because of compilation and / or patch failure because of changes.**
 
 get official ubuntu minimal 18.04 from Hardkernel and start your Odroid C1/C1+/C0 with it, then : 
-`apt-get update && apt-get install git`
-`git clone --depth 1 https://github.com/jit06/retroarch_fbdev_c1`
-`cd /root/retroarch_fbdev_c1`
-`./build.sh`
+`apt-get update && apt-get install git
+git clone --depth 1 https://github.com/jit06/retroarch_fbdev_c1
+cd /root/retroarch_fbdev_c1
+./build.sh`
 
 If the check script does not print any problem, you can reboot your board, after some seconds you should see retroarch running (hdmi display)
 
