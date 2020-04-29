@@ -4,3 +4,4 @@
 * if you need wifi : systemctl enable wpa_supplicant
 * Amiga emulator (amiberry) is configured to use .lha games (whdload)
 * tty1 is disabled, use another one or serial or ssh to login
+* default cpu freq is set to 1728Mhz
