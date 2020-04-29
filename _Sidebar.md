@@ -1,8 +1,6 @@
+[Read first !](Read-first-!)
+[How to install](How-to-Install)
+[Roms and scraper](Roms-and-scraper)
 [Emulated systems](Emulated-systems)
-Home
-Emulated systems
-How to Install
-Install from sources
-Logo and splash screen
-Read first !
-Roms and scraper
+[Install from sources](Install-from-sources)
+[Logo and splash screen](Logo-and-splash-screen)
