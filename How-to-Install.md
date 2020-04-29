@@ -1,9 +1,12 @@
 Download the latest release
 
 Uncompress the archive, eg:
-`xz -d gamodroidC0_v1.0.img.xz`
+```bash
+xz -d gamodroidC0_v1.0.img.xz
+```
 
 Write it to an emmc or sdcard, which must be at least 4GB, eg: 
-`sudo dd if=gamodroidC0_v1.0.img of=/dev/sdb bs=4M`
-
+```bash
+sudo dd if=gamodroidC0_v1.0.img of=/dev/sdb bs=4M
+```
 Boot your Odroid C1/C1+/C0 with it, you can now go to first step.
