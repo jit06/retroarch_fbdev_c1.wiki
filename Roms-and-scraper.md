@@ -19,10 +19,10 @@ The scraper is in /root/retroarch_fbdev_c1/scraper, you can get help on how to u
 
 To scrap all you roms for the first time : 
 ```bash
-./scraper -s -g -p`
+./scraper.sh -s -g -p`
 ```
 
 If you already have a rom collection that has been scraped with skyscraper in emulationstation format, you can use existing gamelist.xml files and only generate retroarch playlists:
 ```bash
-./scraper -p
+./scraper.sh -p
 ```
