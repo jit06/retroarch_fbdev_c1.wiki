@@ -1,13 +1,13 @@
 ## Copie your ROMS
 
-Roms must be in /root/RetroPie/roms
+Roms must be in /root/RetroPie/roms  
 Bios must be in /root/RetroPie/BIOS
 
 If you boot from an emmc and have a microSD, the microSD will automatically be mounted to /root/Retropie at boot.
 
 ## Scraper
 
-Retroarch scraper is ready to use, but it may not found all your games and does not support video previews.
+Retroarch scraper is ready to use, but it may not found all your games and does not support video previews.  
 Fbneo dat files are present in /root/.config/retroarch to get good naming with retroarch scraper
 
 Gamodroid include a custom scraper based on skyscraper. To use it, you need to login on your odroid board either with ssh or with a serial console.
