@@ -26,3 +26,5 @@ If you already have a rom collection that has been scraped with skyscraper in em
 ```bash
 ./scraper.sh -p
 ```
+
+After scraping has finished, you need to restart retroarch (or reboot) to see your games.
