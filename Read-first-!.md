@@ -5,3 +5,5 @@
 * Amiga emulator (amiberry) is configured to use .lha games (whdload)
 * tty1 is disabled, use another one or serial or ssh to login
 * default cpu freq is set to 1728Mhz
+
+To install, got to [How to install](How-to-Install)
