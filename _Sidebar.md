@@ -1,4 +1,4 @@
-1. [Important infos !](Important-information-!)
+1. [Important infos](Important-informations)
 2. [How to install](How-to-Install)
 3. [Roms and scraper](Roms-and-scraper)
 4. [Display settings](Display-settings)
