@@ -1,4 +1,4 @@
-**Beware : building depends on retropie's uptrean and may not work because of compilation and / or patch failure because of changes.**
+**Beware : building depends on retropie's upstream and may not work because of compilation and / or patch failure because of changes.**
 
 get official ubuntu minimal 18.04 from Hardkernel and start your Odroid C1/C1+/C0 with it, then : 
 ```bash
