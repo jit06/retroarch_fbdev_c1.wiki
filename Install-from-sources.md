@@ -1,7 +1,13 @@
 # Base install
 **Beware : building depends on retropie's upstream and may not work because of compilation and / or patch failure because of changes.**
 
-get my custom tiny-ubuntu from https://github.com/jit06/tiny-ubuntu and start your Odroid C1/C1+/C0 with it, then : 
+Get my custom tiny-ubuntu from https://github.com/jit06/tiny-ubuntu and start your Odroid C1/C1+/C0 with it.
+Ensure that the auto-upgrade is disabled in /etc/apt/apt.conf.d/20auto-upgrades:
+```bash
+APT::Periodic::Update-Package-Lists "0";
+APT::Periodic::Unattended-Upgrade "0";
+```
+Reboot to be sure then:
 ```bash
 git clone --depth 1 https://github.com/jit06/retroarch_fbdev_c1
 cd /root/retroarch_fbdev_c1
