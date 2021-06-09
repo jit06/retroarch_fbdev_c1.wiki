@@ -28,3 +28,4 @@ If you already have a rom collection that has been scraped with skyscraper in em
 ```
 
 After scraping has finished, you need to restart retroarch (or reboot) to see your games.
+If you scraped videos, they can be display by pressing start button. The video of the current game will be displayed in the left upper corner)
